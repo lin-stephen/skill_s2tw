@@ -99,5 +99,4 @@ channels, EPUB packaging rules, why no HTML parser) so they aren't repeated.
 
 ## License
 
-No license yet. Without one, default copyright applies (others can view but not
-reuse). Add a `LICENSE` file (e.g. MIT) to allow reuse.
+[MIT](LICENSE) © 2026 Stephen Lin
